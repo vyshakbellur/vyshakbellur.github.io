@@ -2,7 +2,7 @@ import { useState } from 'react';
 import apiWorldSpeakingUrl from '../assets/api-world-speaking.jpg';
 import cisoNewYorkPanelUrl from '../assets/ciso-new-york-panel.jpg';
 
-const BIO = `Applied AI researcher and Senior Software Engineer at JPMorgan Chase. Published by Oxford University Press. I speak and judge work across governed generative AI, agentic security, and reliable production systems.`;
+const BIO = `I’m Vyshak Bellur, a Software Engineer III at JPMorgan Chase and a PhD student in Information Technology at the University of the Cumberlands. My independent research focuses on checking what AI agents may do and verifying what they actually did. I speak about agent permissions, security checks, and the practical trade-offs of building reliable software.`;
 
 type Engagement = {
   title: string;
@@ -98,11 +98,11 @@ const JUDGING: JudgingEngagement[] = [
 ];
 
 const TOPICS = [
-  'Governed generative AI in regulated environments',
-  'Secure and reliable agentic systems',
-  'Designing production AI beyond prototypes',
-  'AI adoption, trust, and human behavior',
-  'Engineering controls for enterprise AI',
+  'Checking permissions before AI agents act',
+  'Verifying outcomes after an agent takes action',
+  'The trade-off between security checks and latency',
+  'What influences adoption of governed generative AI',
+  'Building reliable interfaces and APIs for AI workflows',
 ];
 
 export default function Speak() {

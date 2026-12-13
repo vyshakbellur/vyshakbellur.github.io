@@ -26,18 +26,18 @@ type CareerItem = {
    CAREER DATA — Git-Graph Topology
    ═══════════════════════════════════════════ */
 const CAREER_DATA: Record<string, CareerItem> = {
-  'jpmc': { company: 'JPMorgan Chase & Co.', role: 'Senior Software Engineer', period: 'Jun 2023 – Present',
-    commits: ['Modernizing investment-discovery services from SOAP to REST', 'Improved automated test coverage from 18% to 80%', 'Built an LLM-assisted tool for wealth-intelligence workflows', 'Supported production reliability, including TLS and ADFS certificate lifecycle work'] },
+  'jpmc': { company: 'JPMorgan Chase & Co.', role: 'Software Engineer III', period: 'Jun 2023 – Present',
+    commits: ['Modernizing investment-discovery services from SOAP to REST', 'Strengthened automated testing for production services', 'Built an LLM-assisted tool for wealth-intelligence workflows', 'Supported production reliability, including TLS and ADFS certificate lifecycle work'] },
   'walmart': { company: 'Walmart Global Tech', role: 'Software Engineer', period: 'Dec 2022 – Jun 2023',
     commits: ['Built React analytics dashboards isolating shopper behavior & channel metrics', 'Enforced strict TDD universally with Jest, Cypress, and JUnit', 'Implemented complex role and region-based access control inside systems'] },
   'ford': { company: 'Altimetrik · Ford Motor Company engagement', role: 'Software Consultant', period: 'Mar 2021 – Dec 2022',
-    commits: ['Contributed to an EV beta platform serving approximately 15,000 U.S. users', 'Delivered full-stack features with React, TypeScript, Spring Boot, and MySQL', 'Integrated Splunk and Amplitude for application observability and product insights'] },
+    commits: ['Contributed to an EV beta platform', 'Delivered full-stack features with React, TypeScript, Spring Boot, and MySQL', 'Integrated Splunk and Amplitude for application observability and product insights'] },
   'synchrony': { company: 'Synchrony · Consulting engagement', role: 'Senior Software Engineer', period: 'Jun 2018 – Dec 2021',
-    commits: ['Architected event-driven microservices processing 1.2M+ tx/day', 'Achieved sub-50ms latency utilizing Kafka, RabbitMQ, and Redis', 'Built a reusable React UI component library adopted across enterprise teams'] },
+    commits: ['Built event-driven financial services', 'Worked with Kafka, RabbitMQ, and Redis for messaging and caching', 'Built a reusable React UI component library adopted across enterprise teams'] },
   'sdsu': { company: 'SDSU Research Foundation', role: 'Research Software Developer', period: '2019 – 2020',
     commits: ['Deployed CIBER Portal — robust program CMS empowering non-technical staff', 'Engineered bioinformatics data pipelines improving ingestion scalability'] },
   'ubs': { company: 'UBS (via HCL)', role: 'Software Engineer', period: 'Aug 2014 – May 2018',
-    commits: ['Engineered Enterprise HR automation frameworks (Java Spring Boot, MySQL)', 'Reduced onboarding and background-check effort by ~70%', 'Designed extensible schemas and front-end workflows for employee platforms'] },
+    commits: ['Engineered Enterprise HR automation frameworks (Java Spring Boot, MySQL)', 'Automated onboarding and background-check workflows', 'Designed extensible schemas and front-end workflows for employee platforms'] },
 };
 
 
@@ -73,7 +73,7 @@ const EDU_NODES: EduNode[] = [
   { id: 'grad-web', strand: 1, u: 600, title: 'Grad Cert Web & Mobile Apps', institution: 'San Diego State University', period: '2019', description: 'Advanced coursework spanning full-stack web architectures, mobile deployments, and API integrations.', impact: 'Provides the structural engineering background needed to build tangible UI/UX interfaces over complex back-end architectures.', courses: ['Advanced Web Applications', 'Mobile Development Frameworks'], color: '#10b981' },
   { id: 'aws-dev', strand: 1, u: 750, title: 'AWS Certified Developer – Associate', institution: 'Amazon Web Services', url: 'https://cp.certmetrics.com/amazon/en/public/verify/credential/9c863874de0e4e3b8279faae6cae39b3', description: 'Cloud-native application development, serverless computing, and robust CI/CD pipelines on AWS infrastructure.', impact: 'Validates my ability to turn research and models into reliable, highly-available production APIs.', courses: [], color: '#f59e0b' },
   { id: 'aws-arch', strand: 1, u: 900, title: 'AWS Solutions Architect – Associate', institution: 'Amazon Web Services', url: 'https://cp.certmetrics.com/amazon/en/public/verify/credential/J8X553629M4E1XG0', description: 'Designing highly available, scalable, fault-tolerant, and cost-optimized enterprise cloud architectures.', impact: 'Empowers me to architect resilient ML production pipelines and orchestration layers.', courses: [], color: '#ef4444' },
-  { id: 'phd', strand: 0, u: 1050, title: 'PhD Candidate', institution: 'University of the Cumberlands', period: '2022 – Present', description: 'Approved dissertation topic: “Predictors of Behavioral Intention to Adopt Governed Generative AI in Regulated Financial Document Workflows: A Quantitative UTAUT Study.”', impact: 'A quantitative study of the factors that influence whether professionals intend to adopt governed generative AI in high-accountability document workflows.', courses: [], color: '#8b5cf6' },
+  { id: 'phd', strand: 0, u: 1050, title: 'PhD, Information Technology (in progress)', institution: 'University of the Cumberlands', period: '2022 – Present', description: 'Approved dissertation topic: “Predictors of Behavioral Intention to Adopt Governed Generative AI in Regulated Financial Document Workflows: A Quantitative UTAUT Study.”', impact: 'A quantitative study of the factors that influence whether professionals intend to adopt governed generative AI in high-accountability document workflows.', courses: [], color: '#8b5cf6' },
 ];
 
 /* ─── Dynamic adventure images with captions ─── */
@@ -165,13 +165,13 @@ function BiographyTab() {
   return (
     <div className="max-w-3xl mx-auto px-5 py-6 space-y-5 text-sm leading-[1.7] text-white/80">
       <p>
-        I am a Senior Software Engineer at JPMorgan Chase and an applied AI researcher. My work focuses on trustworthy adoption: how AI systems are governed, integrated, and relied upon in environments where accuracy, accountability, and operational resilience matter.
+        I’m Vyshak Bellur, a Software Engineer III at JPMorgan Chase and a PhD student in Information Technology at the University of the Cumberlands. I build full-stack software. In my independent research, I study how to check an AI agent’s permissions before it acts and verify what happened afterward.
       </p>
       <p>
-        In industry, I have worked across financial services, retail, and automotive technology, building production software, modernizing services, and improving system reliability. I speak about governed generative AI, agentic security, and the engineering decisions required to move from prototypes to dependable systems.
+        I have worked across financial services, retail, and automotive technology, building interfaces and APIs, modernizing services, and improving reliability. My API World talk explored the trade-off between security checks and latency in agentic systems. Sentinel, my research on policy checks before agent action, is an accepted full paper for oral presentation at ISDFS 2027; it is not yet published.
       </p>
       <p>
-        My approved PhD dissertation topic is <em className="text-white/95 not-italic font-medium">“Predictors of Behavioral Intention to Adopt Governed Generative AI in Regulated Financial Document Workflows: A Quantitative UTAUT Study.”</em> My published work with Prof. Sam Kassegne, released by Oxford University Press, applies machine learning to structural relationships among ancient writing systems. My earlier research also includes computational biology at San Diego State University.
+        My approved PhD dissertation topic is <em className="text-white/95 not-italic font-medium">“Predictors of Behavioral Intention to Adopt Governed Generative AI in Regulated Financial Document Workflows: A Quantitative UTAUT Study.”</em> This dissertation studies adoption intent, separately from my technical experiments on AI controls. My published work in Digital Scholarship in the Humanities applies machine learning to relationships among writing systems. My earlier research also includes computational biology at San Diego State University.
       </p>
       <p>
         Outside of the terminal, I run long distances and do adventure travel. I am a Royal Challengers Bengaluru fan, a mountain person, and a believer that pattern recognition is a universal language.

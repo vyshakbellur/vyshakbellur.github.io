@@ -24,20 +24,20 @@ export default function Home() {
             />
             
             <h1 className="mb-5 text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl">
-              Trustworthy AI<br />for real-world systems.
+              Full-stack engineer working on verifiable AI for sensitive workflows.
             </h1>
             
             <p className="text-sm md:text-base font-semibold tracking-wide text-amber-400/90 mb-6 font-mono uppercase">
-              Applied AI Researcher <span className="px-1 font-sans text-amber-400/40">|</span> Senior Software Engineer
+              Software Engineer III <span className="px-1 font-sans text-amber-400/40">|</span> Independent Research
             </p>
 
             <p className="text-sm md:text-base leading-relaxed text-white/70 max-w-md mb-8">
-              I build production systems in regulated financial services and research how people adopt governed generative AI. I speak on agentic security, AI governance, and reliable AI systems.
+              I’m a Software Engineer III at JPMorgan Chase and a PhD student in Information Technology at the University of the Cumberlands. My independent research asks how AI systems can show what they were allowed to read or do, and what actually happened afterward.
             </p>
 
             {/* Evidence micro-bar */}
             <div className="mb-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-white/45">
-              {['Oxford University Press', 'CISO New York', 'Globee Awards judge'].map((p, i) => (
+              {['ISDFS 2027 · paper accepted', 'API World speaker', 'Published digital humanities research'].map((p, i) => (
                 <span key={p} className="flex items-center gap-2">
                   {i > 0 && <span className="text-white/10">·</span>}
                   <span className="cursor-default transition-colors hover:text-white/80">{p}</span>
@@ -48,10 +48,10 @@ export default function Home() {
             {/* CTAs */}
             <div className="flex flex-wrap gap-3">
               <Link
-                to="/speak"
+                to="/writing"
                 className="inline-flex items-center gap-2 rounded-lg bg-amber-400 px-4 py-2 text-xs font-semibold text-slate-950 hover:bg-amber-300 transition-all"
               >
-                Speaking
+                Research & writing
               </Link>
               <Link
                 to="/contact"

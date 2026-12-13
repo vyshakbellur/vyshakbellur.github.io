@@ -115,17 +115,29 @@ export default function Writing() {
           Research & Writing
         </h1>
         <p className="text-lg md:text-xl text-white/60 font-light max-w-3xl leading-relaxed">
-          Peer-reviewed research, technical articles, and practical lessons from building AI and software systems in regulated environments.
+          I study how to check what an AI agent may read or do, and how to verify the outcome. Here are my research, technical articles, and earlier work in digital humanities.
         </p>
         <div className="mt-10 h-px w-full bg-white/10" />
       </div>
+
+      <section className="section-enter mb-12 rounded-2xl border border-white/10 bg-white/[0.025] p-5 sm:p-6" aria-labelledby="sentinel-heading">
+        <p className="mb-3 text-xs font-medium text-amber-300/80">ISDFS 2027 · Accepted full paper · Oral presentation</p>
+        <h2 id="sentinel-heading" className="mb-4 text-2xl font-semibold text-white/95">Sentinel: checking policy before an agent acts</h2>
+        <p className="max-w-3xl text-sm leading-relaxed text-white/70">Sentinel examines policy checks between an AI agent’s proposed action and its execution. My focus is on making those checks explicit, so permission to act can be evaluated outside the model.</p>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-white/50">Accepted for oral presentation at ISDFS 2027; not yet published, and no DOI has been assigned. Any earlier public draft is a separate version from the accepted manuscript.</p>
+      </section>
+
+      <section className="section-enter mb-12 max-w-3xl" aria-labelledby="doctoral-heading">
+        <h2 id="doctoral-heading" className="mb-3 text-xl font-semibold text-white/90">Doctoral research: adoption of governed generative AI</h2>
+        <p className="text-sm leading-relaxed text-white/60">My PhD in Information Technology at the University of the Cumberlands is in progress. My dissertation studies factors that influence professionals’ intention to adopt governed generative AI in regulated financial document workflows. It is an adoption study, separate from my technical experiments on AI controls.</p>
+      </section>
 
       {/* Two-column: Research | Articles */}
       <div className="grid gap-8 lg:grid-cols-2 items-start">
 
         {/* ── LEFT: Published Literature ── */}
-        <div className="section-enter">
-          <div className="mb-8 text-[10px] font-semibold tracking-[0.2em] text-white/40 uppercase">Academic Publications</div>
+        <div className="section-enter min-w-0">
+          <div className="mb-8 text-[10px] font-semibold tracking-[0.2em] text-white/40 uppercase">Publications · Digital humanities</div>
           <div className="space-y-10">
             {PUBLICATIONS.map((p, index) => {
               const isHero = index === 0;
@@ -162,7 +174,7 @@ export default function Writing() {
         </div>
 
         {/* ── RIGHT: Selected articles + Medium feed ── */}
-        <div className="section-enter">
+        <div className="section-enter min-w-0">
           <div className="flex items-center justify-between mb-4">
             <div className="text-[10px] font-semibold tracking-[0.2em] text-white/40 uppercase">Selected technical articles</div>
             <a
@@ -178,7 +190,7 @@ export default function Writing() {
           <div className="space-y-3 mb-9">
             {FEATURED_ARTICLES.map((article) => (
               <a key={article.href} href={article.href} target="_blank" rel="noreferrer" className="group block rounded-xl border border-white/5 bg-white/[0.02] p-4 hover:border-white/10 hover:bg-white/[0.045] transition-all">
-                <div className="mb-2 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-amber-300/70">
+                <div className="mb-2 flex flex-wrap items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-amber-300/70">
                   <span>{article.outlet}</span>
                   <span className="text-white/15">·</span>
                   <span className="text-white/30">{article.date}</span>
