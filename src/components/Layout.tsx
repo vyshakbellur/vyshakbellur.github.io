@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { profile } from '../data/profile';
+import { nav } from '../data/nav';
 import CompactHeader from './CompactHeader';
 import Console from './Console';
 import auroraUrl from '../assets/aurora_mountain.png';
@@ -8,6 +9,14 @@ import auroraUrl from '../assets/aurora_mountain.png';
 export default function Layout() {
   const { pathname } = useLocation();
   const isHome = pathname === '/';
+
+  useEffect(() => {
+    const route = pathname.replace(/\/+$/, '') || '/';
+    if (!nav.some((item) => item.href === route)) return;
+    const canonical = `https://vyshakbellur.github.io${route === '/' ? '/' : `${route}/`}`;
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', canonical);
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', canonical);
+  }, [pathname]);
   const [chatOpen, setChatOpen] = useState(false);
 
   return (
