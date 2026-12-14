@@ -24,7 +24,7 @@ export default function Home() {
             />
             
             <h1 className="mb-5 text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl">
-              Full-stack engineer working on verifiable AI for sensitive workflows.
+              Secure and verifiable AI for sensitive workflows
             </h1>
             
             <p className="text-sm md:text-base font-semibold tracking-wide text-amber-400/90 mb-6 font-mono uppercase">

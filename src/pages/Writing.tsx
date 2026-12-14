@@ -120,11 +120,31 @@ export default function Writing() {
         <div className="mt-10 h-px w-full bg-white/10" />
       </div>
 
+      <div className="section-enter mb-5">
+        <h2 className="text-2xl font-semibold text-white/95">AI security &amp; agent assurance</h2>
+        <p className="mt-2 text-sm leading-relaxed text-white/60">Policy checks and explicit controls before an agent acts.</p>
+      </div>
+
       <section className="section-enter mb-12 rounded-2xl border border-white/10 bg-white/[0.025] p-5 sm:p-6" aria-labelledby="sentinel-heading">
         <p className="mb-3 text-xs font-medium text-amber-300/80">ISDFS 2027 · Accepted full paper · Oral presentation</p>
-        <h2 id="sentinel-heading" className="mb-4 text-2xl font-semibold text-white/95">Sentinel: checking policy before an agent acts</h2>
+        <h3 id="sentinel-heading" className="mb-4 text-2xl font-semibold text-white/95">Sentinel: checking policy before an agent acts</h3>
         <p className="max-w-3xl text-sm leading-relaxed text-white/70">Sentinel examines policy checks between an AI agent’s proposed action and its execution. My focus is on making those checks explicit, so permission to act can be evaluated outside the model.</p>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-white/50">Accepted for oral presentation at ISDFS 2027; not yet published, and no DOI has been assigned. Any earlier public draft is a separate version from the accepted manuscript.</p>
+      </section>
+
+      <section className="section-enter mb-12 max-w-3xl" aria-labelledby="guardian-heading">
+        <h3 id="guardian-heading" className="mb-3 text-xl font-semibold text-white/90">Guardian workshop: exploring agent controls</h3>
+        <p className="text-sm leading-relaxed text-white/60">Public workshop labs accompanying my API World work explore deterministic checks around proposed agent actions. These are educational prototypes with synthetic examples, not evidence of production adoption.</p>
+        <a href="https://github.com/vyshakbellur/guardian-workshop" target="_blank" rel="noreferrer" className="mt-4 inline-block text-sm text-amber-300/80 hover:text-amber-200">Public workshop labs ↗</a>
+      </section>
+
+      <section className="section-enter mb-12 rounded-2xl border border-white/10 bg-white/[0.025] p-5 sm:p-6" aria-labelledby="verification-heading">
+        <h2 id="verification-heading" className="mb-4 text-2xl font-semibold text-white/95">Outcome verification &amp; reliability</h2>
+        <p className="mb-5 max-w-3xl text-sm leading-relaxed text-white/60">Checking what happened after an action, and whether a system actually recovered.</p>
+        <h3 className="mb-3 text-xl font-semibold text-white/90">ARIA: incident investigation and verified recovery</h3>
+        <p className="max-w-3xl text-sm leading-relaxed text-white/70">ARIA is a research harness for LLM-assisted investigation of microservice incidents. It explores how telemetry, source code, and change history can support an investigation, while treating diagnosis and verified recovery as separate outcomes.</p>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-white/50">Research in progress. It is not a validated autonomous recovery product, and no accepted publication or demonstrated improvement over an ordinary agent is claimed.</p>
+        <a href="https://github.com/vyshakbellur/ARIA_Self_Healing_Framework" target="_blank" rel="noreferrer" className="mt-4 inline-block text-sm text-amber-300/80 hover:text-amber-200">Public research repository ↗</a>
       </section>
 
       <section className="section-enter mb-12 max-w-3xl" aria-labelledby="doctoral-heading">
@@ -137,6 +157,8 @@ export default function Writing() {
 
         {/* ── LEFT: Published Literature ── */}
         <div className="section-enter min-w-0">
+          <h2 className="mb-3 text-xl font-semibold text-white/75">Applied ML</h2>
+          <p className="mb-6 text-sm leading-relaxed text-white/50">A separate research line applying machine learning to relationships among writing systems.</p>
           <div className="mb-8 text-[10px] font-semibold tracking-[0.2em] text-white/40 uppercase">Publications · Digital humanities</div>
           <div className="space-y-10">
             {PUBLICATIONS.map((p, index) => {

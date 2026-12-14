@@ -165,7 +165,7 @@ function BiographyTab() {
   return (
     <div className="max-w-3xl mx-auto px-5 py-6 space-y-5 text-sm leading-[1.7] text-white/80">
       <p>
-        I’m Vyshak Bellur, a Software Engineer III at JPMorgan Chase and a PhD student in Information Technology at the University of the Cumberlands. I build full-stack software. In my independent research, I study how to check an AI agent’s permissions before it acts and verify what happened afterward.
+        I’m Vyshak Bellur, a senior software engineer focused on secure and verifiable AI for sensitive workflows. My formal role at JPMorgan Chase is Software Engineer III. I’m also a PhD student in Information Technology at the University of the Cumberlands. In my independent research, I study how to check an AI agent’s permissions before it acts and verify what happened afterward.
       </p>
       <p>
         I have worked across financial services, retail, and automotive technology, building interfaces and APIs, modernizing services, and improving reliability. My API World talk explored the trade-off between security checks and latency in agentic systems. Sentinel, my research on policy checks before agent action, is an accepted full paper for oral presentation at ISDFS 2027; it is not yet published.

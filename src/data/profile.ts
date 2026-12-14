@@ -12,7 +12,7 @@ export const profile = {
       resume: "/Vyshak_Bellur_Resume.pdf",
     },
     about: [
-      "I build full-stack software and study how AI actions can be checked and verified.",
+      "I’m a senior software engineer focused on secure and verifiable AI for sensitive workflows.",
       "My research examines the adoption of governed generative AI in financial document workflows.",
     ],
     highlights: [
