@@ -8,6 +8,7 @@ const TABS = [
   { id: 'biography',  label: 'Biography' },
   { id: 'career',     label: 'Career' },
   { id: 'education',  label: 'Education' },
+  { id: 'certificates', label: 'Certificates' },
   { id: 'running',    label: 'Running' },
   { id: 'music',      label: 'Music' },
   { id: 'travel',     label: 'Travel' },
@@ -109,7 +110,7 @@ export default function About() {
         <div className="flex flex-wrap items-center gap-4 mb-4">
           {/* Core Credentials */}
           <div className="flex flex-wrap gap-1 bg-white/[0.03] p-1 rounded-xl border border-white/5">
-            {TABS.slice(0, 3).map((tab) => (
+            {TABS.slice(0, 4).map((tab) => (
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
@@ -128,7 +129,7 @@ export default function About() {
           
           {/* Supporting Actors (Personal) */}
           <div className="flex flex-wrap gap-1">
-            {TABS.slice(3).map((tab) => (
+            {TABS.slice(4).map((tab) => (
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
@@ -151,6 +152,7 @@ export default function About() {
         {activeTab === 'biography' && <BiographyTab />}
         {activeTab === 'career' && <CareerTab />}
         {activeTab === 'education' && <EducationTab />}
+        {activeTab === 'certificates' && <CertificatesTab />}
         {activeTab === 'running' && <RunningTab />}
         {activeTab === 'music' && <MusicTab />}
         {activeTab === 'travel' && <TravelTab />}
@@ -487,4 +489,32 @@ function TravelTab() {
       </div>
     </div>
   );
+}
+
+
+function CertificatesTab() {
+  const certificates = [
+    { title: 'AWS Certified Solutions Architect – Associate', href: '/certificates/aws-solutions-architect.pdf' },
+    { title: 'CITI Program: Social & Behavioral Research Basic/Refresher', href: '/certificates/citiCertificate.pdf' },
+    { title: 'UC Irvine: Introduction to the Internet of Things and Embedded Systems', href: '/certificates/Coursera1.png' },
+    { title: 'Stanford: Algorithms Specialization', href: '/certificates/Coursera2.png' },
+    { title: 'ETIC-2026: Technical Session Chair', href: '/certificates/ETIC2026_Technical_Session_Chair_Vyshak_Bellur.pdf' },
+    { title: 'Globee Awards for Business: Volunteer Judge', href: '/certificates/globee-judge.pdf' },
+    { title: 'LA Hacks: Mentor', href: '/certificates/la-hacks-mentor.pdf' },
+    { title: 'AI Solution Makers Hackathon: Judge', href: '/certificates/Vyshak_Bellur_Judge_Certificate_2026-09-30.pdf' },
+    { title: 'International Observe the Moon Night 2026: Participation', href: '/certificates/moon-night.png' },
+    ];
+  return (
+    <section className="w-full max-w-6xl mx-auto px-5 py-8">
+    <h2 className="text-2xl font-bold text-white/95 mb-6">Certificates</h2>
+    <div className="grid gap-4 md:grid-cols-2">
+      {certificates.map((certificate) => (
+      <a key={certificate.href} href={certificate.href} target="_blank" rel="noopener noreferrer" className="rounded-xl border border-white/15 bg-white/[0.06] p-5 text-white/90 hover:border-amber-400/50 hover:text-amber-300 transition-colors">
+      <span className="font-semibold">{certificate.title}</span>
+      <span className="block mt-2 text-sm text-amber-400/80">View certificate ↗</span>
+      </a>
+      ))}
+    </div>
+    </section>
+    );
 }
